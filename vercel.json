@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/services/:path",
+      "destination": "/services/:path.html"
+    },
+    {
+      "source": "/areas-we-serve/:path",
+      "destination": "/areas-we-serve/:path.html"
+    },
+    {
+      "source": "/blog/:path",
+      "destination": "/blog/:path.html"
+    }
+  ]
+}
